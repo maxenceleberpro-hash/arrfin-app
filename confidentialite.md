@@ -4,7 +4,7 @@ title: Arrfin · Politique de confidentialité
 
 # Politique de confidentialité d'Arrfin
 
-*Dernière mise à jour : 19 novembre 2026*
+*Dernière mise à jour : 27 décembre 2026* · [English version](en/privacy.html)
 
 **En bref : Arrfin ne collecte aucune donnée. Il n'y a ni compte Arrfin, ni statistiques, ni publicité, ni serveur Arrfin.**
 
@@ -14,17 +14,17 @@ Arrfin est un lecteur pour **ton propre** serveur Jellyfin. L'app se connecte un
 
 - **ton serveur Jellyfin**, pour afficher et lire tes vidéos ;
 - **TMDB** (The Movie Database), avec **ta propre clé**, pour le catalogue de Découvrir ;
-- **ton Radarr et ton Sonarr**, si tu les configures, pour y ajouter des films et des séries.
+- **ton Radarr, ton Sonarr et ton Bazarr**, si tu les configures, pour y ajouter des films et des séries et trouver des sous-titres.
 
 Ces services sont les tiens ou ceux que tu as choisis. Ce que tu leur envoies (par exemple une recherche de titre envoyée à TMDB) est régi par leurs propres conditions. Arrfin n'en reçoit jamais de copie.
 
 ## Ce qui reste sur ton appareil
 
 - L'adresse de ton serveur, ton nom d'utilisateur et tes réglages.
-- Ton jeton de connexion Jellyfin et tes clés TMDB, Radarr et Sonarr, rangés dans le **trousseau** de l'appareil.
+- Ton jeton de connexion Jellyfin et tes clés TMDB, Radarr, Sonarr et Bazarr, rangés dans le **trousseau** de l'appareil.
 - Tes avis (« j'aime », « déjà vu »…) et des copies temporaires de listes (cache), pour que l'app s'ouvre plus vite.
 
-Rien de tout cela n'est envoyé au développeur. Supprimer l'app supprime ces données. « Se déconnecter » efface la connexion au serveur.
+Rien de tout cela n'est envoyé au développeur. « Se déconnecter » efface la connexion au serveur, et chaque clé peut être retirée dans les réglages de l'app. Supprimer l'app supprime ses réglages, tes avis et le cache. iOS et tvOS peuvent garder les éléments du trousseau après la suppression d'une app : pour les effacer aussi, déconnecte-toi et retire tes clés avant.
 
 ## Transfert entre tes appareils
 
@@ -41,9 +41,3 @@ Arrfin ne s'adresse pas spécifiquement aux enfants et ne collecte aucune donné
 ## Contact
 
 Pour toute question : **[maxenceleber.pro@gmail.com](mailto:maxenceleber.pro@gmail.com)**
-
----
-
-# Arrfin privacy policy (English)
-
-**Arrfin collects no data.** There is no Arrfin account, no analytics, no advertising and no Arrfin server. The app only connects to services you set up yourself: your Jellyfin server, TMDB (with your own key), and your Radarr / Sonarr. Your settings, keys (stored in the Keychain) and preferences stay on your device and are never sent to the developer. Purchases are handled entirely by Apple. Contact: maxenceleber.pro@gmail.com.
